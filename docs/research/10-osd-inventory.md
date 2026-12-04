@@ -2,6 +2,8 @@
 
 Recorded by hand from a real 27GM950B (firmware 3.05, 2026-10-20): every menu page, every option. This is what nubless is measured against: a control is "done" when each option below is readable and (if we ever write it) writable with the OSD agreeing.
 
+A second pass (2026-12-03) with the plain-language description of every option: [`12-osd-menu-reference.md`](12-osd-menu-reference.md). The option lists in both documents agree.
+
 Status key: ✔ mapped and used · ◐ read-only or partly mapped · ○ not mapped yet · ⛔ never (deny-list).
 
 | Menu | Setting | Options in the OSD | In nubless | Next step |
